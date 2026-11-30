@@ -11,7 +11,7 @@ from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Cm, Pt, RGBColor
 
-ROOT = Path(r"d:\вуз\алгосы")
+ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "Контрольная работа 1.docx"
 FIG = ROOT / "_control_fig"
 FIG.mkdir(exist_ok=True)
