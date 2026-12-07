@@ -198,6 +198,7 @@ def add_toc(paragraph):
 
 
 doc = Document()
+doc.core_properties.author = "Арсений Герасимов"
 section = doc.sections[0]
 section.page_width = Cm(21.0)
 section.page_height = Cm(29.7)
@@ -314,9 +315,9 @@ P("Практические работы № 1, 2, 3, 4, 5", center=True, bold=T
 
 for _ in range(4):
     P("", center=True, indent=False, space_after=0)
-P("Выполнил: студент ________________________________", center=False, indent=False, space_after=2)
-P("Группа: _________________________________________", indent=False, space_after=8)
-P("Проверил: Преснецова Виктория Юрьевна", indent=False, space_after=2)
+P("Выполнил: Арсений Герасимов", center=False, indent=False, space_after=2)
+P("Группа: Эфбо-16-25", indent=False, space_after=8)
+P("Проверила: Преснецова Виктория Юрьевна", indent=False, space_after=2)
 
 for _ in range(3):
     P("", center=True, indent=False, space_after=0)
