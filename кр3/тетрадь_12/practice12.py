@@ -83,6 +83,14 @@ def task_3():
 
 
 if __name__ == "__main__":
-    parser = argparse.ArgumentParser()
-    parser.add_argument("task", type=int, choices=(1, 2, 3))
-    (task_1, task_2, task_3)[parser.parse_args().task - 1]()
+    parser = argparse.ArgumentParser(description="Практическая работа № 12")
+    parser.add_argument("task", type=int, nargs="?", choices=(1, 2, 3),
+                        help="номер задания, по умолчанию запускаются все задания")
+    selected = parser.parse_args().task
+    tasks = (task_1, task_2, task_3)
+    if selected is None:
+        for number, run in enumerate(tasks, 1):
+            print(f"\nЗадание {number}")
+            run()
+    else:
+        tasks[selected - 1]()
