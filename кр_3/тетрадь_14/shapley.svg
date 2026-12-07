@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460"
+width="720" height="460" role="img">
+<title>Распределение выигрыша по Шепли</title>
+<rect width="720" height="460" fill="white"/>
+<g font-family="Arial, sans-serif" font-size="16" fill="#18283b">
+<text x="360" y="38" font-size="24" text-anchor="middle">Распределение выигрыша по Шепли</text>
+<path d="M75,380.0 H685" stroke="#dbe4ee"/><text x="64" y="385.0" text-anchor="end">0</text><path d="M75,341.75 H685" stroke="#dbe4ee"/><text x="64" y="346.75" text-anchor="end">1</text><path d="M75,303.5 H685" stroke="#dbe4ee"/><text x="64" y="308.5" text-anchor="end">2</text><path d="M75,265.25 H685" stroke="#dbe4ee"/><text x="64" y="270.25" text-anchor="end">3</text><path d="M75,227.0 H685" stroke="#dbe4ee"/><text x="64" y="232.0" text-anchor="end">4</text><path d="M75,188.75 H685" stroke="#dbe4ee"/><text x="64" y="193.75" text-anchor="end">5</text><path d="M75,150.5 H685" stroke="#dbe4ee"/><text x="64" y="155.5" text-anchor="end">6</text><path d="M75,112.25 H685" stroke="#dbe4ee"/><text x="64" y="117.25" text-anchor="end">7</text><path d="M75,74.0 H685" stroke="#dbe4ee"/><text x="64" y="79.0" text-anchor="end">8</text><rect x="112" y="102.6875" width="86" height="277.3125" fill="#245d92"/><text x="155" y="93.6875" text-anchor="middle">29/4</text><text x="155" y="405" text-anchor="middle">A</text><rect x="260" y="179.1875" width="86" height="200.8125" fill="#245d92"/><text x="303" y="170.1875" text-anchor="middle">21/4</text><text x="303" y="405" text-anchor="middle">B</text><rect x="408" y="217.4375" width="86" height="162.5625" fill="#245d92"/><text x="451" y="208.4375" text-anchor="middle">17/4</text><text x="451" y="405" text-anchor="middle">C</text><rect x="556" y="255.6875" width="86" height="124.3125" fill="#245d92"/><text x="599" y="246.6875" text-anchor="middle">13/4</text><text x="599" y="405" text-anchor="middle">D</text>
+</g>
+</svg>
