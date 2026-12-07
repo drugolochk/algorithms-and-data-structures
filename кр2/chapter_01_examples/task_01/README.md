@@ -12,7 +12,7 @@ v1 → v3 → v5 → v6. Длина 5 + 1 + 2 = 8.
 
 ![Граф задачи](graph.png)
 
-Запуск из папки `КР2`
+Запуск из папки `кр2`
 
 ```text
 python -m chapter_01_examples.task_01.solution

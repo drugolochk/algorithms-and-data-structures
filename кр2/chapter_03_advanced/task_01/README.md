@@ -12,7 +12,7 @@
 
 ![Граф задачи](graph.png)
 
-Запуск из папки `КР2`
+Запуск из папки `кр2`
 
 ```text
 python -m chapter_03_advanced.task_01.solution

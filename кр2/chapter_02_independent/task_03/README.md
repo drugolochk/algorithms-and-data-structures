@@ -12,7 +12,7 @@ S → A → C → T. Время 5 + 3 + 4 = 12 мин.
 
 ![Граф задачи](graph.png)
 
-Запуск из папки `КР2`
+Запуск из папки `кр2`
 
 ```text
 python -m chapter_02_independent.task_03.solution
